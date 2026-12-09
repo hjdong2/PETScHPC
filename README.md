@@ -196,5 +196,4 @@ $M$ doubles and the number of processes grows 4×; ideal is constant time, $E(p)
 
 **Summary:** both studies show that on one node this memory-bound solver is limited by shared memory
 bandwidth from about 8–16 processes on, and that GAMG keeps the iteration count nearly constant, which
-is the precondition for good weak scaling. Next steps: bind processes to cores, and scale across
-several nodes, where each node adds its own memory bandwidth.
+is the precondition for good weak scaling.
