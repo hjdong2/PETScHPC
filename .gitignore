@@ -3,3 +3,4 @@ build/
 build-opt/
 *.sw?
 *.out
+notes/learning-plan.md
