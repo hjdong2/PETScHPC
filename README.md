@@ -164,9 +164,7 @@ hardware and communication, not from the algorithm.
   levels there are few unknowns but still all processes, so latency and load imbalance dominate.
   On 1 process none of this parallel overhead exists, so the first step pays a fixed cost (68%),
   after which the efficiency declines slowly.
-- The solve is slightly superlinear at 2–4 processes (101–103%). Each process owns only $1/p$ of the
-  matrix, but even at 2 processes that is about 125 MB, far more than one 32 MB L3 slice, so the
-  likely cause is more total cache and bandwidth; the effect is small and close to run-to-run noise.
+
 
 ### Weak scaling (fixed work per process: about 263,000 unknowns)
 
